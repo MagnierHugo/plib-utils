@@ -14,7 +14,8 @@ FetchContent_MakeAvailable(plib_utils)
 target_link_libraries(app PRIVATE plib::utils)
 ```
 
-Then use `#include <plib/utils/align.hpp>` or `import plib.utils;`. The module form needs
+Then use `#include <plib/utils/align.hpp>` or
+`#include <plib/utils/fixed_string.hpp>` and `import plib.utils;`. The module form needs
 `import std`, so the consumer must set the same `CMAKE_EXPERIMENTAL_CXX_IMPORT_STD` gate as
 `plib-cmake/cmake/PlibSetup.cmake`; without it the library is header-only.
 
